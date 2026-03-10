@@ -1,0 +1,10 @@
+/.plastic
+/.vscode
+/Assembly-CSharp.csproj
+/ignore.conf
+/Library
+/Logs
+/Packages
+/ProjectSettings
+/Temp
+/UserSettings
